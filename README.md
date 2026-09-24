@@ -1,5 +1,19 @@
 # Andy's Dungeon
 
+[![Project Status: Concept – Minimal or no implementation has been done yet, or the repository is only intended to be a limited example, demo, or proof-of-concept.](https://www.repostatus.org/badges/latest/concept.svg)](https://www.repostatus.org/#concept)
+[![Documentation](https://img.shields.io/badge/contents-game%20design%20document-526CFE.svg)](#interactive-playable-cv--technical-showcase)
+[![Unity](https://img.shields.io/badge/engine-Unity-000000.svg?logo=unity&logoColor=white)](https://unity.com/)
+[![C#](https://img.shields.io/badge/C%23-239120.svg?logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
+[![URP](https://img.shields.io/badge/rendering-URP-1A6DD4.svg)](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@latest)
+[![WebGL](https://img.shields.io/badge/target-WebGL-654FF0.svg?logo=webgl&logoColor=white)](https://webgl.org/)
+[![Bilingual](https://img.shields.io/badge/languages-en--US%20%C2%B7%20pt--BR-0A9EDC.svg)](#supported-languages)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
+> **Status:** this repository holds the design document, not a build. The
+> sections below describe the game as designed; nothing has been implemented
+> yet.
+
+
 ## Interactive Playable CV & Technical Showcase
 
 **Andy's Dungeon** is a first-person interactive portfolio built in Unity WebGL.
